@@ -1,0 +1,7 @@
+如校網已放置 School-Notices.html，修改以下兩個路徑以配合實際位置。
+<iframe src="/notices/School-Notices.html?embed=1" title="家長通告" style="display:block;width:100%;height:85vh;min-height:560px;border:0"></iframe>
+<p><a href="/notices/School-Notices.html" target="_blank" rel="noopener">另開家長通告</a></p>
+
+如只可編輯 Drupal 內頁，可直接嵌入 GitHub Pages，請把 OWNER 和 REPO 換成實際資料。
+<iframe src="https://OWNER.github.io/REPO/?embed=1" title="家長通告" style="display:block;width:100%;height:85vh;min-height:560px;border:0"></iframe>
+<p><a href="https://OWNER.github.io/REPO/" target="_blank" rel="noopener">另開家長通告</a></p>
